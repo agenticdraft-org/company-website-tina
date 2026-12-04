@@ -62,3 +62,6 @@ dist
 
 # Design mockups (reference only — the site renders the diagram in HTML/CSS)
 design/
+
+.claude/artifacts/
+.pnpm-store/
